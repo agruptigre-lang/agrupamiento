@@ -427,7 +427,7 @@ with tab2:
                         hide_index=True
                     )
 
-                    texto_whatsapp = armar_texto_whatsappAgrup(texto_mesa,num,personas_mesa)
+                    texto_whatsapp = armar_texto_whatsappAgrup(texto_mesa,num.group(),personas_mesa)
 
                     st.markdown(
                         f"""
